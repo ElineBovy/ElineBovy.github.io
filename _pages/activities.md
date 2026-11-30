@@ -34,4 +34,4 @@ nav_order: 5
 *  [Christine Mohrmann Stipend](https://www.ru.nl/en/research/prizes-and-grants/christine-mohrmann-stipend) 2026
 
 ### Subreviewer
-I have reviewed for: IJCAI. I have subreviewed for: NeurIPS, AAMAS, TACAS, LICS, FMCAD, and ECAI.
+I have reviewed for: IJCAI and NeurIPS. I have subreviewed for: IJCAI, NeurIPS, AAMAS, TACAS, LICS, FMCAD, ICALP, and ECAI.
